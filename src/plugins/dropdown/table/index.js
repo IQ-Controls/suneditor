@@ -4,8 +4,8 @@ import { Controller, SelectMenu, ColorPicker, Figure, _DragHandle } from '../../
 
 const { _w, ON_OVER_COMPONENT } = env;
 
-const ROW_SELECT_MARGIN = 6;
-const CELL_SELECT_MARGIN = 6;
+const ROW_SELECT_MARGIN = 2;
+const CELL_SELECT_MARGIN = 2;
 const CELL_DECIMAL_END = 0;
 
 const RESIZE_CELL_CLASS = '.se-table-resize-line';
